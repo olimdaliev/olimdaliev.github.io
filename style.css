@@ -365,7 +365,7 @@ nav{max-height:75svh;overflow:auto;right:5%}
 #ending .registan-link{position:relative;z-index:2;margin:0 auto}
 #ending .film{background:var(--paper)}
 #ending .composition{display:grid;grid-template-columns:51% 49%;align-items:center}
-#ending .engraving{width:100%;aspect-ratio:790/775;background:url(temur-a.webp) left top/194.43% auto no-repeat;clip-path:polygon(0 0,100% 0,100% 89%,79% 89%,76% 100%,0 100%);mask-image:linear-gradient(black 78%,transparent 90%)}
+#ending .engraving{width:100%;aspect-ratio:790/775;background:url(temur-a.webp?v=13baacc) left top/194.43% auto no-repeat;clip-path:polygon(0 0,100% 0,100% 89%,79% 89%,76% 100%,0 100%);mask-image:linear-gradient(black 78%,transparent 90%)}
 #ending .motto{margin:0;padding:0 5vw 5vw 0}
 #ending .motto figcaption:before{content:"";display:block;height:1px;width:4rem;background:var(--gold);margin:0 auto 1.2rem}
 #ending .registan-link{margin-top:-5vw}
